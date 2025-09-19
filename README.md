@@ -99,7 +99,8 @@ Then open the browser link displayed in the terminal (usually http://localhost:8
 ## 📤 Submission
 
 This repository is hosted on GitHub:  
-[https://github.com/<Isika-Pascalia>/Frameworks_Assignment](https://github.com/<isika-Pascalia>/Frameworks_Assignment)
+https://github.com/Isika-Pascalia/Frameworks_Assignment.git
+
 
 
 
